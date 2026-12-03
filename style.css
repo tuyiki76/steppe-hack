@@ -88,3 +88,15 @@ label{font-weight:600;margin-bottom:-8px}
   section{scroll-margin-top:0}
   .hero{padding:80px 0 70px}
 }
+
+/* dark theme (bonus task) */
+@media (prefers-color-scheme: dark){
+  :root{--bg:#0f1220; --band:#171a2b; --text:#e6e8ef; --muted:#b4bac6; --accent:#a78bfa}
+  .site-header{background:rgba(15,18,32,.95);border-bottom-color:#2a2f45}
+  .card{background:#1d2135;box-shadow:none}
+  .day{border-color:#2a2f45}
+  th,td{border-bottom-color:#2a2f45}
+  input,select{background:#0f1220;color:var(--text);border-color:#4a5170}
+  .btn{background:#6d28d9}
+  .btn:hover{background:#5b21b6}
+}
